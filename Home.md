@@ -1,3 +1,5 @@
-
-
+[![Build Status](https://travis-ci.org/Spown/mongoose-i18n-localize.svg?branch=master)](https://travis-ci.org/Spown/mongoose-i18n-localize)
+[![Build status](https://ci.appveyor.com/api/projects/status/1xpqlqiytps1mds3?svg=true)](https://ci.appveyor.com/project/Spown/mongoose-i18n-localize)
 [![Known Vulnerabilities](https://snyk.io/test/github/spown/mongoose-i18n-localize/badge.svg)](https://snyk.io/test/github/spown/mongoose-i18n-localize)
+[![Coverage Status](https://coveralls.io/repos/github/Spown/mongoose-i18n-localize/badge.svg?branch=master)](https://coveralls.io/github/Spown/mongoose-i18n-localize?branch=master)
+[![Dependency Status](https://gemnasium.com/badges/github.com/Spown/mongoose-i18n-localize.svg)](https://gemnasium.com/github.com/Spown/mongoose-i18n-localize)
